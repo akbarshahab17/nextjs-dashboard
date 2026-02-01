@@ -1,5 +1,8 @@
 import { GlobeAltIcon } from '@heroicons/react/24/outline';
-import { lusitana } from '@/app/ui/fonts';
+// Remove or replace the next import if '@/app/ui/fonts' does not exist or is incorrect
+// import { lusitana } from '@/app/ui/fonts';
+
+const lusitana = { className: '' }; // Temporary fallback, replace with actual font or style if desired
 
 export default function AcmeLogo() {
   return (
